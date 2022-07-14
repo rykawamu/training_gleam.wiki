@@ -17,3 +17,10 @@ ElliはWoogaとGame Analyticsで実運用に使われています。Elli は OTP
 ```
 
  - https://github.com/elli-lib/elli
+
+## Gitpod
+
+GitPodオンラインGleam開発環境
+GleamはGitpod上でテストすることができます。この環境にはErlangとElixirが付属しています。Webサーバを動かす場合は、3000番ポートも公開されています。
+
+- https://gitpod.io/#https://github.com/codec-abc/gitpod-gleam
